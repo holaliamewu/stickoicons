@@ -1,101 +1,61 @@
+"use client";
+
+import { useState } from "react"
 import Image from "next/image";
+import { ALL_ICONS } from "/iconsdata.js"
 
 export default function Home() {
-  return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              app/page.js
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+  const [ openIconModal, setOpenIconModal ] = useState(false);
+
+  return (
+    <div className="py-8 min-h-screen mx-auto font-[manrope]  ">
+        <header className="flex items-center justify-between mx-auto w-[90%] " >
+          <h3 className="font-[modak] text-[24px] " >stickoicons</h3>
+          <span className="flex gap-4 text-[14px] font-light text-gray-500 " >
+              <nav className="gap-1 items-center hidden md:flex hover:bg-gray-600/5 cursor-pointer p-2 rounded-[12px] " ><Image src="/notepad.svg" alt="notepad icon" width={20} height={20} />License</nav>
+              <nav className="gap-1 items-center hidden md:flex hover:bg-gray-600/5 cursor-pointer p-2 rounded-[12px] " ><Image src="/badge.svg" alt="badge icon" width={20} height={20} />Donate</nav>
+              <nav className="flex gap-1 items-center hover:bg-gray-600/5 cursor-pointer p-2 rounded-[12px] " ><Image src="/menu.svg" alt="menu icon" width={20} height={20} /></nav>
+          </span>
+        </header>
+        <main className="mx-auto mt-[120px]" >
+            <section className="flex flex-col justify-center mx-auto w-fit " >
+              <h1 className="text-[48px] text-center font-bold " >Human-like matchstick<br /> icons</h1>
+              <span className="border-[1px] border-gray-600/50 py-[10px] px-[2px] pr-[15px] pl-[40px] rounded-full relative w-fit mx-auto mt-[24px] " >
+                  <input className="text-[12px] outline-none " placeholder="Type to search for icons" />
+                  <Image src="/search.svg" alt="search_icon" width={16} height={16} className="absolute top-[16px] left-[20px] " />
+              </span>
+            </section>
+            <section className="grid grid-cols-4 md:grid-cols-8  gap-x-[50px] gap-y-[25px] w-[90%] max-w-[1150px] mt-[86px] mx-auto " >
+            {ALL_ICONS.map(icon => ( <span className="group flex flex-col relative "><Image src={`/icons/${icon.link}.svg`} onClick={ () => setOpenIconModal(true)}  className="cursor-pointer min-w-[50px] md:min-w-[100px] hover:bg-gray-600/5 " alt="gym icon v2" width={100} height={100} key={icon.link} />
+            <p className="absolute -bottom-1 text-[12px] bg-red-300 w-full mx-auto hidden group-hover:block" >{icon.name}</p>
+            </span>))}
+            </section>
+            {openIconModal && (
+            <section 
+              onClick={() => setOpenIconModal(false)} 
+              className="flex items-center justify-center fixed top-0 left-0 w-screen h-screen backdrop-blur-xs"
+            >
+              <div 
+                onClick={(e) => e.stopPropagation()} 
+                className="flex items-center justify-center rounded-[12px] shadow-xs bg-gradient-to-br from-green-50 to-blue-50 w-[400px] aspect-video mx-auto"
+              >
+                <span className="flex w-2/5 h-full">
+                  <Image src="/icons/runningv1.svg" alt="someone running" width={200} height={200} />
+                </span>
+                <div className="flex flex-col items-center justify-between h-full rounded-r-[12px] w-3/5 p-4">
+                  <h2>running-v1</h2>
+                  <h2 className="text-[12px] text-gray-400">sports athlete</h2>
+                  <span className="flex flex-col gap-2 text-xs w-full">
+                    <button className="border-[0.5px] py-1 w-full rounded-md">Copy to clipboard</button>
+                    <button className="border-[0.5px] py-1 w-full rounded-md">Download icon</button>
+                  </span>
+                </div>
+              </div>
+            </section>
+          )}
+
+        </main>
     </div>
   );
 }
