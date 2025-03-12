@@ -54,7 +54,7 @@ export default function Home() {
               >
                 <h2 className="text-3xl font-[900] mb-6 underline" >License</h2>
                 <h4 className="text-sm text-gray-600 mb-2 " >Nothing legal here. </h4>
-                <h4 className="text-sm text-gray-600 mb-2 " >The creator is actually happy you're here. </h4>
+                <h4 className="text-sm text-gray-600 mb-2 " >The creator is actually happy you are here. </h4>
                 <h4 className="text-sm text-gray-600 " >Just give some credit whenever you use it.</h4>
                 <h4 className="text-sm text-gray-600 " >Enjoy🥂.</h4>
               </div>
