@@ -27,7 +27,7 @@ export default function Home() {
               </span>
             </section>
             <section className="grid grid-cols-4 md:grid-cols-8  gap-x-[50px] gap-y-[25px] w-[90%] max-w-[1150px] mt-[86px] mx-auto " >
-            {ALL_ICONS.map(icon => ( <span className="group flex flex-col relative "><Image src={`/icons/${icon.link}.svg`} onClick={ () => setOpenIconModal(true)}  className="cursor-pointer min-w-[50px] md:min-w-[100px] hover:bg-gray-600/5 " alt="gym icon v2" width={100} height={100} key={icon.link} />
+            {ALL_ICONS.map(icon => ( <span className="group flex flex-col relative " key={icon.link}><Image src={`/icons/${icon.link}.svg`} onClick={ () => setOpenIconModal(true)}  className="cursor-pointer min-w-[50px] md:min-w-[100px] hover:bg-gray-600/5 " alt="gym icon v2" width={100} height={100}  />
             <p className="absolute -bottom-1 text-[12px] bg-red-300 w-full mx-auto hidden group-hover:block" >{icon.name}</p>
             </span>))}
             </section>
