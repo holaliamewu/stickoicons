@@ -2,7 +2,7 @@ import { Modak, Manrope } from "next/font/google";
 import "./globals.css";
 
 const manrope = Manrope({
-  weight: "500",
+  weight: "variable",
   subsets: ["latin"],
   variable: "--font-manrope",
 });
@@ -15,7 +15,7 @@ const modak = Modak({
 
 export const metadata = {
   title: "Sticko Icons",
-  description: "Human-like icons for all kinds of projects",
+  description: "A minimalist collection of human-like matchstick figures that capture emotion and movement with just a few lines.",
 };
 
 export default function RootLayout({ children }) {

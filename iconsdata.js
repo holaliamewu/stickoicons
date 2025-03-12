@@ -8,91 +8,91 @@ export const ALL_ICONS = [
         {
             name: "cycling-v1",
             description: "A cyclist",
-            tags: [""],
+            tags: ["sports", "bicycle"],
             link: "cyclingv1"
         },
         {
             name: "cycling-v2",
             description: "A cyclist",
-            tags: [""],
+            tags: ["sports", "bicycle"],
             link: "cyclingv2"
         },
         {
             name: "cycling-v3",
             description: "A cyclist",
-            tags: [""],
+            tags: ["sports", "bicycle"],
             link: "cyclingv3"
         },
         {
             name: "gym-v1",
             description: "A person working out.",
-            tags: ["gym"],
+            tags: ["gym", "workout"],
             link: "gymv1"
         },
         {
             name: "gym-v2",
             description: "A person working out.",
-            tags: ["gym"],
+            tags: ["gym", "workout"],
             link: "gymv2"
         },
         {
             name: "gym-v3",
             description: "A person working out.",
-            tags: ["gym"],
+            tags: ["gym", "workout"],
             link: "gymv3"
         },
         {
             name: "playing-football",
             description: "A person playing football/soccer.",
-            tags: [""],
+            tags: ["sports", "soccer"],
             link: "playingfootball"
         },
         {
-            name: "relaxing-at-the-beach",
+            name: "pool-side",
             description: "A person relaxing on chair at the beach.",
-            tags: [""],
+            tags: ["mindfulness", "relaxation"],
             link: "relaxing"
         },
         {
             name: "running-v1",
             description: "A person/athlete running/sprinting.",
-            tags: [""],
+            tags: ["athletics", ],
             link: "runningv1"
         },
         {
             name: "running-v2",
             description: "A person/athlete running/sprinting.",
-            tags: [""],
+            tags: ["athletics", ],
             link: "runningv2"
         },
         {
             name: "running-v3",
             description: "A person/athlete running/sprinting.",
-            tags: [""],
+            tags: ["athletics", ],
             link: "runningv3"
         },
         {
-            name: "using-a-laptop-v1",
+            name: "hacker-v1",
             description: "",
-            tags: [""],
+            tags: ["dev", ],
             link: "usinglaptopv1"
         },
         {
-            name: "using-a-laptop-v2",
+            name: "hacker-v2",
             description: "",
-            tags: [""],
+            tags: ["dev",  ],
             link: "usinglaptopv2"
         },
         {
-            name: "using-a-laptop-v3",
+            name: "hacker-v3",
             description: "",
-            tags: [""],
+            tags: ["dev", "frustration"],
             link: "usinglaptopv3"
         },
         {
             name: "yoga",
             description: "",
-            tags: ["yoga"],
+            tags: ["mindfulness"],
             link: "yoga"
         }
 ]
