@@ -84,7 +84,7 @@ export default function Home() {
           <span className="flex gap-4 text-[14px] font-light text-gray-500 " >
               <nav 
                 onClick={ () => setOpenLicenseModal(true)} 
-                className="gap-1 items-center hidden md:flex hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " >
+                className="gap-1 items-center flex hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " >
                   <Image src="/notepad.svg" alt="notepad icon" width={20} height={20} />License</nav>
               {/* <nav 
                 onClick={ () => setOpenDonateModal(true)} 
