@@ -96,7 +96,7 @@ export default function Home() {
                 <Image src="/menu.svg" alt="menu icon" width={20} height={20} /></nav> */}
           </span>
         </header>
-        <main className="mt-[120px] w-full" >
+        <main className="mt-[86px] md:mt-[120px] w-full" >
             <section className="flex flex-col justify-center mx-auto w-fit " >
               <h1 className="text-gray-900 text-[48px] w-[450px] text-center font-[800] leading-tight " >Human-like matchstick icons</h1>
               <p className="text-[14px] font-[400] text-gray-500 mx-auto w-[400px] mt-[16px] " >A minimalist collection of human-like matchstick figures that capture emotion and movement with just a few lines. Enjoy🥂</p>
