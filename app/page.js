@@ -78,22 +78,25 @@ export default function Home() {
   }
 
   return (
-    <div className="py-8 min-h-screen mx-auto font-[manrope]  ">
+    <div className="py-8 min-w-[450px] min-h-screen font-[manrope]  ">
         <header className="flex items-center justify-between mx-auto w-[90%] " >
           <h3 className="font-[modak] text-[24px] " >stickoicons</h3>
           <span className="flex gap-4 text-[14px] font-light text-gray-500 " >
               <nav 
                 onClick={ () => setOpenLicenseModal(true)} 
-                className="gap-1 items-center hidden md:flex hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " ><Image src="/notepad.svg" alt="notepad icon" width={20} height={20} />License</nav>
+                className="gap-1 items-center hidden md:flex hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " >
+                  <Image src="/notepad.svg" alt="notepad icon" width={20} height={20} />License</nav>
               {/* <nav 
                 onClick={ () => setOpenDonateModal(true)} 
-                className="gap-1 items-center hidden md:flex hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " ><Image src="/badge.svg" alt="badge icon" width={20} height={20} />Donate</nav>
+                className="gap-1 items-center hidden md:flex hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " >
+                <Image src="/badge.svg" alt="badge icon" width={20} height={20} />Donate</nav>
               <nav 
                 // onClick={ () => setOpenMoreModal(true)} 
-                className="flex gap-1 items-center hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " ><Image src="/menu.svg" alt="menu icon" width={20} height={20} /></nav> */}
+                className="flex gap-1 items-center hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 cursor-pointer p-2 rounded-[12px] " >
+                <Image src="/menu.svg" alt="menu icon" width={20} height={20} /></nav> */}
           </span>
         </header>
-        <main className="mx-auto mt-[120px]" >
+        <main className="mt-[120px] w-full" >
             <section className="flex flex-col justify-center mx-auto w-fit " >
               <h1 className="text-gray-900 text-[48px] w-[450px] text-center font-[800] leading-tight " >Human-like matchstick icons</h1>
               <p className="text-[14px] font-[400] text-gray-500 mx-auto w-[400px] mt-[16px] " >A minimalist collection of human-like matchstick figures that capture emotion and movement with just a few lines. Enjoy🥂</p>
@@ -102,7 +105,7 @@ export default function Home() {
                   <Image src="/search.svg" alt="search_icon" width={16} height={16} className="absolute top-[16px] left-[20px] " />
               </span>} */}
             </section>
-            <section className="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8  gap-x-[50px] gap-y-[25px] w-[96%] lg:w-[90%] max-w-[1150px] mt-[86px] mx-auto " >
+            <section className="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8  gap-x-[50px] gap-y-[25px] min-w-[400px] lg:w-[90%] max-w-[1150px] mx-auto px-[5%] md:px-0 mt-[86px] " >
             {ALL_ICONS.map(icon => ( 
               <span 
                   onClick={ () => setSelectedIcon({name: icon.name, link: icon.link, tags: icon.tags})}
@@ -113,7 +116,7 @@ export default function Home() {
             </section>
             {openIconModal && <ExpandIconModal />}
             {openLicenseModal && <LicenseModal />}
-            {openDonateModal && <DonateModal />}
+            {/* {openDonateModal && <DonateModal />} */}
         </main>
     </div>
   );
