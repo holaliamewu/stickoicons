@@ -132,7 +132,7 @@ export default function Home() {
         <main className="mt-[86px] md:mt-[120px] w-full" >
             <section className="flex flex-col justify-center mx-auto w-fit " >
               <h1 className="text-gray-900 text-[48px] w-[450px] text-center font-[800] leading-tight " >Human-like matchstick icons</h1>
-              <p className="text-[16px] font-[600] md:font-[400] text-gray-500 text-center mx-auto w-[400px] mt-[16px] " >A minimalist collection of human-like matchstick figures that capture emotion and movement with just a few lines. Enjoy🥂</p>
+              <p className="text-[16px] font-[400] text-gray-500 text-center mx-auto w-[400px] mt-[16px] " >A minimalist collection of human-like matchstick figures that capture emotion and movement with just a few lines. Enjoy🥂</p>
               {/* {<span className="border-[1px] border-gray-600/50 py-[10px] px-[2px] pr-[15px] pl-[40px] rounded-full relative w-fit mx-auto mt-[24px] " >
                   <input className="text-[12px] outline-none " placeholder="Type to search for icons" />
                   <Image src="/search.svg" alt="search_icon" width={16} height={16} className="absolute top-[16px] left-[20px] " />
@@ -141,7 +141,7 @@ export default function Home() {
             <section className="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-8  gap-x-[50px] gap-y-[25px] min-w-[400px] lg:w-[90%] max-w-[1150px] mx-auto px-[5%] md:px-0 mt-[86px] " >
             {ALL_ICONS.map(icon => ( 
               <span 
-                  onClick={ () => setSelectedIcon({name: icon.name, link: icon.link, tags: icon.tags, svg: icon.svg})}
+                  onClick={ () => setSelectedIcon({name: icon.link, link: icon.link, tags: icon.tags, svg: icon.svg})}
                   className="flex flex-col hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 rounded-[12px] min-w-[50px] md:min-w-[100px]" key={icon.link}>
                   <Image src={`/icons/${icon.link}.svg`} onClick={ () => setOpenIconModal(true)}  className="cursor-pointer min-w-[50px] md:min-w-[100px] " alt="gym icon v2" width={100} height={100}  />
                   <p className="text-[12px] text-gray-500 font-[300] w-fit pb-2 rounded-full mx-auto text-center  " >{icon.name}</p>
