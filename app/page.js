@@ -83,7 +83,7 @@ export default function Home() {
             >
               <div 
                 onClick={(e) => e.stopPropagation()} 
-                className="flex flex-col items-center justify-center rounded-xl shadow-sm bg-gradient-to-br from-green-50 to-blue-50 border border-gray-200 w-[400px] aspect-video mx-auto"
+                className="flex flex-col items-center justify-center rounded-xl bg-gradient-to-br from-green-50 to-blue-50 border border-gray-200 w-[400px] aspect-video mx-auto"
               >
                 <h2 className="text-3xl font-[900] mb-6 underline" >License</h2>
                 <h4 className="text-sm text-gray-600 mb-2 " >Nothing legal here. </h4>
@@ -142,9 +142,9 @@ export default function Home() {
             {ALL_ICONS.map(icon => ( 
               <span 
                   onClick={ () => setSelectedIcon({name: icon.link, link: icon.link, tags: icon.tags, svg: icon.svg})}
-                  className="flex flex-col hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 rounded-[12px] min-w-[50px] md:min-w-[100px]" key={icon.link}>
+                  className="flex flex-col hover:bg-gradient-to-br from-green-50 to-blue-50 border border-white hover:border-gray-200 rounded-[12px] min-w-[50px] md:min-w-[100px] aspect-square " key={icon.link}>
                   <Image src={`/icons/${icon.link}.svg`} onClick={ () => setOpenIconModal(true)}  className="cursor-pointer min-w-[50px] md:min-w-[100px] " alt="gym icon v2" width={100} height={100}  />
-                  <p className="text-[12px] text-gray-500 font-[300] w-fit pb-2 rounded-full mx-auto text-center  " >{icon.name}</p>
+                  <p className="text-[12px] text-gray-500 font-[300] w-fit pb-2 rounded-full mx-auto text-center  " >{icon.link}</p>
             </span>))}
             </section>
             {openIconModal && <ExpandIconModal />}
