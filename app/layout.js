@@ -1,5 +1,6 @@
 import { Modak, Manrope } from "next/font/google";
 import "./globals.css";
+import { Toaster } from 'sonner';
 
 const manrope = Manrope({
   weight: "variable",
@@ -25,6 +26,7 @@ export default function RootLayout({ children }) {
         className={`${manrope.variable} ${modak.variable} antialiased`}
       >
         {children}
+        <Toaster position="top-right" richColors />
       </body>
     </html>
   );
