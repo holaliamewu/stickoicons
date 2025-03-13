@@ -78,7 +78,7 @@ export default function Home() {
   }
 
   return (
-    <div className="py-8 min-w-[450px] min-h-screen font-[manrope]  ">
+    <div className="py-3 md:py-8 min-w-[450px] min-h-screen font-[manrope]  ">
         <header className="flex items-center justify-between mx-auto w-[90%] " >
           <h3 className="font-[modak] text-[24px] " >stickoicons</h3>
           <span className="flex gap-4 text-[14px] font-light text-gray-500 " >
