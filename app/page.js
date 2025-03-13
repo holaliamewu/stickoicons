@@ -99,7 +99,7 @@ export default function Home() {
         <main className="mt-[86px] md:mt-[120px] w-full" >
             <section className="flex flex-col justify-center mx-auto w-fit " >
               <h1 className="text-gray-900 text-[48px] w-[450px] text-center font-[800] leading-tight " >Human-like matchstick icons</h1>
-              <p className="text-[14px] font-[400] text-gray-500 mx-auto w-[60%] max-w-[400px] mt-[16px] " >A minimalist collection of human-like matchstick figures that capture emotion and movement with just a few lines. Enjoy🥂</p>
+              <p className="text-[14px] font-[400] text-gray-500 mx-auto w-[70%] md:w-[400px] mt-[16px] " >A minimalist collection of human-like matchstick figures that capture emotion and movement with just a few lines. Enjoy🥂</p>
               {/* {<span className="border-[1px] border-gray-600/50 py-[10px] px-[2px] pr-[15px] pl-[40px] rounded-full relative w-fit mx-auto mt-[24px] " >
                   <input className="text-[12px] outline-none " placeholder="Type to search for icons" />
                   <Image src="/search.svg" alt="search_icon" width={16} height={16} className="absolute top-[16px] left-[20px] " />
