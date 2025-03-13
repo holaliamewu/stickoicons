@@ -15,7 +15,7 @@ export default function Home() {
         return(
         <section 
               onClick={() => setOpenIconModal(false)} 
-              className="flex items-center justify-center fixed top-0 left-0 w-screen h-screen backdrop-blur-xs"
+              className="flex items-center justify-center fixed top-0 left-0 min-w-[450px] w-screen h-screen backdrop-blur-xs"
             >
               <div 
                 onClick={(e) => e.stopPropagation()} 
@@ -46,7 +46,7 @@ export default function Home() {
         return(
         <section 
               onClick={() => setOpenLicenseModal(false)} 
-              className="flex items-center justify-center fixed top-0 left-0 w-screen h-screen backdrop-blur-xs"
+              className="flex items-center justify-center fixed top-0 left-0 min-w-[450px] w-screen h-screen backdrop-blur-xs"
             >
               <div 
                 onClick={(e) => e.stopPropagation()} 
@@ -65,7 +65,7 @@ export default function Home() {
         return(
         <section 
               onClick={() => setOpenDonateModal(false)} 
-              className="flex items-center justify-center fixed top-0 left-0 w-screen h-screen backdrop-blur-xs"
+              className="flex items-center justify-center fixed top-0 left-0 min-w-[450px] w-screen h-screen backdrop-blur-xs"
             >
               <div 
                 onClick={(e) => e.stopPropagation()} 
