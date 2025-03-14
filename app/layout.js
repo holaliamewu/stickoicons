@@ -1,6 +1,7 @@
 import { Modak, Manrope } from "next/font/google";
 import "./globals.css";
 import { Toaster } from 'sonner';
+import { Analytics } from "@vercel/analytics/react"
 
 const manrope = Manrope({
   weight: "variable",
@@ -29,6 +30,7 @@ export default function RootLayout({ children }) {
         {children}
         <Toaster position="top-right" richColors />
       </body>
+      <Analytics />
     </html>
   );
 }
