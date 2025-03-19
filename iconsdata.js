@@ -1,6 +1,6 @@
 export const ALL_ICONS = [
         {
-            description: "A corporate man with a suitcase.",
+            description: "a corporate man with a suitcase.",
             tags: ["business", "work"],
             link: "corporate-man",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -8,7 +8,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A cyclist",
+            description: "a cyclist",
             tags: ["sports", "bicycle"],
             link: "cycling-v1",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -16,7 +16,7 @@ export const ALL_ICONS = [
                         </svg>`,
         },
         {
-            description: "A cyclist",
+            description: "a cyclist",
             tags: ["sports", "bicycle"],
             link: "cycling-v2",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -24,7 +24,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A cyclist",
+            description: "a cyclist",
             tags: ["sports", "bicycle"],
             link: "cycling-v3",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -32,7 +32,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A person working out.",
+            description: "a person working out.",
             tags: ["gym", "workout"],
             link: "gym-v1",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -40,7 +40,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A person working out.",
+            description: "a person working out.",
             tags: ["gym", "workout"],
             link: "gym-v2",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -48,7 +48,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A person working out.",
+            description: "a person working out.",
             tags: ["gym", "workout"],
             link: "gym-v3",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -56,7 +56,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "Lamine Yamal making magic.",
+            description: "lamine yamal making magic.",
             tags: ["sports", "soccer", "football"],
             link: "lamine-yamal",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -64,7 +64,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A person relaxing on chair at the beach.",
+            description: "a person relaxing on chair at the beach.",
             tags: ["mindfulness", "relaxation"],
             link: "relaxing",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -72,7 +72,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A person/athlete running/sprinting.",
+            description: "a person/athlete running/sprinting.",
             tags: ["athletics", ],
             link: "running-v1",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -80,7 +80,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A person/athlete running/sprinting.",
+            description: "a person/athlete running/sprinting.",
             tags: ["athletics", ],
             link: "running-v2",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -88,7 +88,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A person/athlete running/sprinting.",
+            description: "a person/athlete running/sprinting.",
             tags: ["athletics", ],
             link: "running-v3",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -96,7 +96,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A techie",
+            description: "a techie",
             tags: ["dev", ],
             link: "geek-v1",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -104,7 +104,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A techie",
+            description: "a techie",
             tags: ["dev",  ],
             link: "geek-v2",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -112,7 +112,7 @@ export const ALL_ICONS = [
                         </svg>`
         },
         {
-            description: "A techie",
+            description: "a techie",
             tags: ["dev", "frustration"],
             link: "geek-v3",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -125,6 +125,14 @@ export const ALL_ICONS = [
             link: "yoga",
             svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path fill-rule="evenodd" clip-rule="evenodd" d="M84.7856 45.6315C85.2946 44.8363 85.0627 43.7791 84.2676 43.27C83.4724 42.7609 82.4152 42.9928 81.9061 43.788L70.27 61.9632C69.7609 62.7584 69.9928 63.8156 70.788 64.3247C70.9447 64.425 71.1116 64.4966 71.2825 64.5407L87.1309 80.1555C87.1963 80.2199 87.2656 80.278 87.3379 80.3298V96.3298C87.1311 96.363 86.927 96.435 86.736 96.5485L70.9067 105.954C70.3031 106.313 70.0007 106.985 70.0837 107.64C69.9472 108.253 70.1555 108.919 70.6773 109.341L83.9673 120.094C84.7013 120.688 85.7777 120.574 86.3716 119.84C86.9654 119.106 86.8518 118.03 86.1178 117.436L74.3289 107.898L87.3483 100.162V115.058V115.153V132.153C87.3483 133.097 88.1137 133.863 89.0578 133.863C90.0019 133.863 90.7673 133.097 90.7673 132.153V115.153V115.058V98.0577C90.7673 97.9756 90.7615 97.8949 90.7503 97.8159C90.7547 97.7659 90.757 97.7153 90.757 97.6641V80.3207L106.773 64.5407C106.944 64.4966 107.111 64.425 107.268 64.3247C108.063 63.8156 108.295 62.7584 107.786 61.9632L96.1495 43.788C95.6404 42.9928 94.5831 42.7609 93.788 43.27C92.9929 43.7791 92.7609 44.8363 93.27 45.6315L104.032 62.4415L90.757 75.521V69.7141C94.1884 68.9909 97.0247 66.2856 97.7381 62.627C98.6895 57.7484 95.5057 53.0222 90.6271 52.0708C85.7484 51.1195 81.0222 54.3032 80.0709 59.1819C79.1195 64.0605 82.3032 68.7867 87.1819 69.7381C87.2339 69.7482 87.2859 69.7579 87.3379 69.7671V75.5597L74.0235 62.4415L84.7856 45.6315Z" fill="black"/>
+                        </svg>`
+        },
+        {
+            description: "a tired man",
+            tags: ["tiredness"],
+            link: "tired",
+            svg: `<svg width="179" height="176" viewBox="0 0 179 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M95.7551 29.1435C87.8823 28.0308 80.5982 33.511 79.4855 41.3838C78.6987 46.9511 81.2088 52.2241 85.5305 55.2284L72.1204 99.0638C71.903 99.7744 71.9893 100.505 72.3051 101.118C72.2892 101.298 72.2911 101.483 72.3125 101.67L74.9663 124.922C75.0533 125.685 75.4464 126.338 76.0089 126.774C76.0597 126.907 76.1217 127.038 76.1951 127.166L87.2836 146.465C88.036 147.774 89.7075 148.226 91.017 147.473C92.3265 146.721 92.7781 145.049 92.0257 143.74L80.9372 124.441C80.7746 124.158 80.569 123.915 80.3334 123.716L77.7464 101.05C77.711 100.74 77.6251 100.448 77.4978 100.181L87.3472 67.9854L101.734 83.902L83.7274 88.2288C82.259 88.5817 81.3546 90.0581 81.7074 91.5266C82.0603 92.9951 83.5368 93.8995 85.0052 93.5466L106.646 88.3466C108.115 87.9937 109.019 86.5172 108.666 85.0488C108.594 84.7488 108.475 84.4725 108.319 84.2255C108.355 83.5264 108.123 82.8139 107.617 82.2537L89.2795 61.9671C89.257 61.9422 89.234 61.9177 89.2108 61.8938L90.5724 57.4429C90.9506 57.5277 91.3353 57.5981 91.7258 57.6533C99.5986 58.766 106.883 53.2858 107.995 45.413C109.108 37.5403 103.628 30.2561 95.7551 29.1435Z" fill="black"/>
                         </svg>`
         }
 ]
