@@ -7,7 +7,6 @@ import { toast } from "sonner";
 import {
   motion,
   AnimatePresence,
-  useReducedMotion,
 } from "motion/react";
 
 export default function Home() {
